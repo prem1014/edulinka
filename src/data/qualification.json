@@ -1,0 +1,38 @@
+[
+    {
+        "id": "Intermediate",
+        "name": "Intermediate"
+    },
+    {
+        "id": "BA",
+        "name": "Graduate in Arts"
+    },
+    {
+        "id": "BSC",
+        "name": "Graduate in Science"
+    },
+    {
+        "id": "BCOM",
+        "name": "Graduate in Commerce"
+    },
+    {
+        "id": "BTECH",
+        "name": "Graduate in Engineering"
+    },
+    {
+        "id": "MA",
+        "name": "Master in Arts"
+    },
+    {
+        "id": "MSC",
+        "name": "Master in Science"
+    },
+    {
+        "id": "MCOM",
+        "name": "Master in Commerce"
+    },
+    {
+        "id": "MTECH",
+        "name": "Master in Engineering"
+    }
+]

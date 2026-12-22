@@ -1,0 +1,172 @@
+{
+    "item": [
+        {
+            "id": -1,
+            "name": "LKG",
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "id": 0,
+            "name": "UKG",
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "name": "First Standard",
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Second Standard",
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Third Standard",
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Fourth Standard",
+            "id": 4,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Fiveth Standard",
+            "id": 5,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Sixth Standard",
+            "id": 6,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Seventh Standard",
+            "id": 7,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Eighth Standard",
+            "id": 8,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Ninth Standard",
+            "id": 9,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        },
+        {
+            "name": "Tenth Standard",
+            "id": 10,
+            "section": [
+                {
+                    "id": "A",
+                    "name": "A"
+                },
+                {
+                    "id": "B",
+                    "name": "B"
+                }
+            ]
+        }
+    ]
+}

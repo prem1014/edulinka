@@ -1,0 +1,22 @@
+[
+    {
+        "id": "FRESHERS",
+        "name": "Freshers"
+    },
+    {
+        "id": "1-4",
+        "name": "1 - 4 Years"
+    },
+    {
+        "id": "4-8",
+        "name": "4 - 8 Years"
+    },
+    {
+        "id": "8-12",
+        "name": "8 - 12 Years"
+    },
+    {
+        "id": "12andmore",
+        "name": "Above 12 Years"
+    }
+]

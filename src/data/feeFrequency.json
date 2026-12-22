@@ -1,0 +1,22 @@
+[
+    {
+        "id": "mf",
+        "name": "Monthly"
+    },
+    {
+        "id": "qf",
+        "name": "Quarterly"
+    },
+    {
+        "id": "yf",
+        "name": "Yearly"
+    },
+    {
+        "id": "OneTimeRegistration",
+        "name": "One Time Registration"
+    },
+    {
+        "id": "Transport",
+        "name": "Bus Facility"
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "id": "TF",
+        "name": "Tution Fee"
+    },
+    {
+        "id": "BF",
+        "name": "Bus Fee"
+    },
+    {
+        "id": "OTR",
+        "name": "One Time Registration"
+    }
+]

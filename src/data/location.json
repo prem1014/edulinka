@@ -1,0 +1,450 @@
+{
+    "state": [
+        {
+            "id": "AN",
+            "name": "Andaman and Nicobar Islands"
+        },
+        {
+            "id": "AP",
+            "name": "Andhra Pradesh"
+        },
+        {
+            "id": "AR",
+            "name": "Arunachal Pradesh"
+        },
+        {
+            "id": "AS",
+            "name": "Assam"
+        },
+        {
+            "id": "BR",
+            "name": "Bihar"
+        },
+        {
+            "id": "CG",
+            "name": "Chandigarh"
+        },
+        {
+            "id": "CH",
+            "name": "Chhattisgarh"
+        },
+        {
+            "id": "DH",
+            "name": "Dadra and Nagar Haveli"
+        },
+        {
+            "id": "DD",
+            "name": "Daman and Diu"
+        },
+        {
+            "id": "DL",
+            "name": "Delhi"
+        },
+        {
+            "id": "GA",
+            "name": "Goa"
+        },
+        {
+            "id": "GJ",
+            "name": "Gujarat"
+        },
+        {
+            "id": "HR",
+            "name": "Haryana"
+        },
+        {
+            "id": "HP",
+            "name": "Himachal Pradesh"
+        },
+        {
+            "id": "JK",
+            "name": "Jammu and Kashmir"
+        },
+        {
+            "id": "JH",
+            "name": "Jharkhand"
+        },
+        {
+            "id": "KA",
+            "name": "Karnataka"
+        },
+        {
+            "id": "KL",
+            "name": "Kerala"
+        },
+        {
+            "id": "LD",
+            "name": "Lakshadweep"
+        },
+        {
+            "id": "MP",
+            "name": "Madhya Pradesh"
+        },
+        {
+            "id": "MH",
+            "name": "Maharashtra"
+        },
+        {
+            "id": "MN",
+            "name": "Manipur"
+        },
+        {
+            "id": "ML",
+            "name": "Meghalaya"
+        },
+        {
+            "id": "MZ",
+            "name": "Mizoram"
+        },
+        {
+            "id": "NL",
+            "name": "Nagaland"
+        },
+        {
+            "id": "OD",
+            "name": "Odisha"
+        },
+        {
+            "id": "PD",
+            "name": "Puducherry"
+        },
+        {
+            "id": "PB",
+            "name": "Punjab"
+        },
+        {
+            "id": "RJ",
+            "name": "Rajasthan"
+        },
+        {
+            "id": "SK",
+            "name": "Sikkim"
+        },
+        {
+            "id": "TN",
+            "name": "Tamil Nadu"
+        },
+        {
+            "id": "TS",
+            "name": "Telangana"
+        },
+        {
+            "id": "TR",
+            "name": "Tripura"
+        },
+        {
+            "id": "UP",
+            "name": "Uttar Pradesh"
+        },
+        {
+            "id": "UT",
+            "name": "Uttarakhand"
+        },
+        {
+            "id": "WB",
+            "name": "West Bengal"
+        }
+    ],
+    "district": [
+        {
+            "id": "ARW",
+            "name": "Arwal",
+            "stateId": "BR"
+        },
+        {
+            "id": "BEG",
+            "name": "Begusarai",
+            "stateId": "BR"
+        },
+        {
+            "id": "BHA",
+            "name": "Bhandara",
+            "stateId": "MH"
+        },
+        {
+            "id": "BHO",
+            "name": "Bhojpur",
+            "stateId": "BR"
+        },
+        {
+            "id": "BUX",
+            "name": "Buxar",
+            "stateId": "BR"
+        },
+        {
+            "id": "DAR",
+            "name": "Darbhanga",
+            "stateId": "BR"
+        },
+        {
+            "id": "MOT",
+            "name": "East Champaran (Motihari)",
+            "stateId": "BR"
+        },
+        {
+            "id": "GAY",
+            "name": "Gaya",
+            "stateId": "BR"
+        },
+        {
+            "id": "GOP",
+            "name": "Gopalganj",
+            "stateId": "BR"
+        },
+        {
+            "id": "JAM",
+            "name": "Jamui",
+            "stateId": "BR"
+        },
+        {
+            "id": "JEH",
+            "name": "Jehanabad",
+            "stateId": "BR"
+        },
+        {
+            "id": "KAI",
+            "name": "Kaimur (Bhabua)",
+            "stateId": "BR"
+        },
+        {
+            "id": "KAT",
+            "name": "Katihar",
+            "stateId": "BR"
+        },
+        {
+            "id": "KHA",
+            "name": "Khagaria",
+            "stateId": "BR"
+        },
+        {
+            "id": "KIS",
+            "name": "Kishanganj",
+            "stateId": "BR"
+        },
+        {
+            "id": "LAK",
+            "name": "Lakhisarai",
+            "stateId": "BR"
+        },
+        {
+            "id": "MAD",
+            "name": "Madhepura",
+            "stateId": "BR"
+        },
+        {
+            "id": "MADH",
+            "name": "Madhubani",
+            "stateId": "BR"
+        },
+        {
+            "id": "MUN",
+            "name": "Munger",
+            "stateId": "BR"
+        },
+        {
+            "id": "MUZ",
+            "name": "Muzaffarpur",
+            "stateId": "BR"
+        },
+        {
+            "id": "NAL",
+            "name": "Nalanda",
+            "stateId": "BR"
+        },
+        {
+            "id": "NAW",
+            "name": "Nawada",
+            "stateId": "BR"
+        },
+        {
+            "id": "PAT",
+            "name": "Patna",
+            "stateId": "BR"
+        },
+        {
+            "id": "PUR",
+            "name": "Purnea",
+            "stateId": "BR"
+        },
+        {
+            "id": "ROH",
+            "name": "Rohtas",
+            "stateId": "BR"
+        },
+        {
+            "id": "SAH",
+            "name": "Saharsa",
+            "stateId": "BR"
+        },
+        {
+            "id": "SAM",
+            "name": "Samastipur",
+            "stateId": "BR"
+        },
+        {
+            "id": "CPR",
+            "name": "Saran",
+            "stateId": "BR"
+        },
+        {
+            "id": "SHE",
+            "name": "Sheikhpura",
+            "stateId": "BR"
+        },
+        {
+            "id": "SHEO",
+            "name": "Sheohar",
+            "stateId": "BR"
+        },
+        {
+            "id": "SIT",
+            "name": "Sitamarhi",
+            "stateId": "BR"
+        },
+        {
+            "id": "SIW",
+            "name": "Siwan",
+            "stateId": "BR"
+        },
+        {
+            "id": "SUP",
+            "name": "Supaul",
+            "stateId": "BR"
+        },
+        {
+            "id": "VAI",
+            "name": "Vaishali",
+            "stateId": "BR"
+        },
+        {
+            "id": "WES",
+            "name": "West Champaran",
+            "stateId": "BR"
+        },
+        {
+            "id": "ARA",
+            "name": "Araria",
+            "stateId": "BR"
+        },
+        {
+            "id": "AUR",
+            "name": "Aurangabad",
+            "stateId": "MH"
+        },
+        {
+            "id": "BAN",
+            "name": "Banka",
+            "stateId": "BR"
+        },
+        {
+            "id": "AHM",
+            "name": "Ahmednagar",
+            "stateId": "MH"
+        },
+        {
+            "id": "AKO",
+            "name": "Akola",
+            "stateId": "MH"
+        },
+        {
+            "id": "AMR",
+            "name": "Amravati",
+            "stateId": "MH"
+        },
+        {
+            "id": "BEE",
+            "name": "Beed",
+            "stateId": "MH"
+        },
+        {
+            "id": "BUL",
+            "name": "Buldhana",
+            "stateId": "MH"
+        },
+        {
+            "id": "CHA",
+            "name": "Chandrapur",
+            "stateId": "MH"
+        },
+        {
+            "id": "DHU",
+            "name": "Dhule",
+            "stateId": "MH"
+        },
+        {
+            "id": "GAD",
+            "name": "Gadchiroli",
+            "stateId": "MH"
+        },
+        {
+            "id": "GON",
+            "name": "Gondia",
+            "stateId": "MH"
+        },
+        {
+            "id": "HIN",
+            "name": "Hingoli",
+            "stateId": "MH"
+        },
+        {
+            "id": "JAL",
+            "name": "Jalgaon",
+            "stateId": "MH"
+        },
+        {
+            "id": "JALN",
+            "name": "Jalna",
+            "stateId": "MH"
+        },
+        {
+            "id": "KOL",
+            "name": "Kolhapur",
+            "stateId": "MH"
+        },
+        {
+            "id": "LAT",
+            "name": "Latur",
+            "stateId": "MH"
+        },
+        {
+            "id": "MUS",
+            "name": "Mumbai Suburban",
+            "stateId": "MH"
+        },
+        {
+            "id": "NAG",
+            "name": "Nagpur",
+            "stateId": "MH"
+        },
+        {
+            "id": "NAND",
+            "name": "Nanded",
+            "stateId": "MH"
+        },
+        {
+            "id": "NAN",
+            "name": "Nandurbar",
+            "stateId": "MH"
+        },
+        {
+            "id": "NAS",
+            "name": "Nashik",
+            "stateId": "MH"
+        },
+        {
+            "id": "OSM",
+            "name": "Osmanabad",
+            "stateId": "MH"
+        },
+        {
+            "id": "PAR",
+            "name": "Parbhani",
+            "stateId": "MH"
+        },
+        {
+            "id": "PUN",
+            "name": "Pune",
+            "stateId": "MH"
+        }
+    ]
+}
