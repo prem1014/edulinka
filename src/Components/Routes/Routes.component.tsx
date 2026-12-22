@@ -10,7 +10,7 @@ const router = createBrowserRouter([
     element: <AppNavbar />,
     children: [...routesConfig]
   },
-]);
+], basename: import.meta.env.BASE_URL,);
 
 const AppRoutes = () => {
 
