@@ -1,5 +1,5 @@
 
-name: Deploy Vite React App to GitHub Pages
+name: Deploy EduLinka to GitHub Pages
 
 on:
   push:
@@ -13,16 +13,14 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: github-pages
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    runs-on: ubuntu-latest
 
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # JOB 1: Build and upload
+  build:
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
@@ -40,17 +38,27 @@ jobs:
       - name: Build Vite application
         run: npm run build
 
-      - name: Verify build output
-        run: test -d dist && ls -la dist
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
+      - name: Verify build
+        run: |
+          test -f dist/index.html
+          ls -la dist
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages
           path: ./dist
 
+  # JOB 2: Deploy after build completes
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
