@@ -303,7 +303,7 @@ const Teacher: React.FC<any> = (props: any) => {
     }
 
     return (
-        <div className="mx-auto w-full max-w-5xl">
+        <div className="w-full min-w-0">
             <MSForm
                 text={location.state?.firstName ? 'Update' : 'Save'}
                 formData={teacherFormData}

@@ -159,7 +159,7 @@ const AddStaff = () => {
     }
 
     return (
-        <div className="mx-auto w-full max-w-5xl">
+        <div className="w-full min-w-0">
             <MSForm
                 formData={formData}
                 title="New Staff Details"

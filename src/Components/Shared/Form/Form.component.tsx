@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react'
 import InputPage from '../Form-Elements/Input'
 import MSSelect from '../Form-Elements/DropDown.component'
@@ -8,26 +9,25 @@ import RMBackButton from '../Form-Elements/BackButton'
 import { checkFormValidity } from '../../../Shared/form-validator'
 import { getImageFromArrayBuffer } from '../../../Shared/Utils/Utility'
 
-// Literal class maps keep Tailwind's scanner able to generate every variant used.
 const SPAN_CLASSES: Record<number, string> = {
-  1: 'col-span-12 sm:col-span-1 md:col-span-1',
-  2: 'col-span-12 sm:col-span-2 md:col-span-2',
-  3: 'col-span-12 sm:col-span-3 md:col-span-3',
-  4: 'col-span-12 sm:col-span-4 md:col-span-4',
-  5: 'col-span-12 sm:col-span-5 md:col-span-5',
-  6: 'col-span-12 sm:col-span-6 md:col-span-6',
-  7: 'col-span-12 sm:col-span-7 md:col-span-7',
-  8: 'col-span-12 sm:col-span-8 md:col-span-8',
-  9: 'col-span-12 sm:col-span-9 md:col-span-9',
-  10: 'col-span-12 sm:col-span-10 md:col-span-10',
-  11: 'col-span-12 sm:col-span-11 md:col-span-11',
-  12: 'col-span-12 sm:col-span-12 md:col-span-12',
+  1: 'col-span-12 sm:col-span-1',
+  2: 'col-span-12 sm:col-span-2',
+  3: 'col-span-12 sm:col-span-3',
+  4: 'col-span-12 sm:col-span-4',
+  5: 'col-span-12 sm:col-span-5',
+  6: 'col-span-12 sm:col-span-6',
+  7: 'col-span-12 sm:col-span-7',
+  8: 'col-span-12 sm:col-span-8',
+  9: 'col-span-12 sm:col-span-9',
+  10: 'col-span-12 sm:col-span-10',
+  11: 'col-span-12 sm:col-span-11',
+  12: 'col-span-12 sm:col-span-12',
 }
 
 const toSpanClass = (className: string = '', fallback: number) => {
   const match = className.match(/col-(?:lg-|md-|sm-)?(\d+)/)
   const span = match ? Number(match[1]) : fallback
-  return SPAN_CLASSES[span >= 1 && span <= 12 ? span : 12] || SPAN_CLASSES[12]
+  return SPAN_CLASSES[span >= 1 && span <= 12 ? span : 12]
 }
 
 const MSForm = (props: any) => {
@@ -48,12 +48,14 @@ const MSForm = (props: any) => {
   const flatFormData = (item: any) => {
     const data: any = {}
     const nestedData: any = {}
+
     item?.data?.forEach((row: any) => {
       row?.items?.forEach((col: any) => {
         data[col.data.name] = col.data.value
         nestedData[col.data.name] = { ...col.data }
       })
     })
+
     return { data, nestedData }
   }
 
@@ -64,8 +66,8 @@ const MSForm = (props: any) => {
   const getImagePrev = (src: any) => (
     <img
       src={getImageFromArrayBuffer(src)}
-      alt="preview"
-      className="mt-2 h-20 w-20 rounded-xl border border-slate-200 object-cover"
+      alt="Student preview"
+      className="mt-3 h-24 w-24 rounded-xl border border-slate-200 object-cover shadow-sm"
     />
   )
 
@@ -89,56 +91,154 @@ const MSForm = (props: any) => {
       onChange: (value: any, name: string, fieldStatus: any) =>
         inputChangeHandler(value, name, fieldStatus, rowIndex, colIndex),
     }
+
     switch (col.data.type) {
       case 'select':
         return <MSSelect {...common} options={col.data.options} />
+
       case 'textarea':
         return <MSTextArea {...common} />
+
       case 'datetime':
         return <MSDatePicker {...common} />
+
       default:
         return (
           <>
             <InputPage {...common} type={col.data.type} />
-            {col.data.type === 'file' && col.data.value && getImagePrev(col.data.value)}
+            {col.data.type === 'file' && col.data.value &&
+              getImagePrev(col.data.value)}
           </>
         )
     }
   }
 
   return (
-    <section className="mx-auto w-full max-w-5xl">
-      <div className="mb-6 text-center">
-        {title && <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">{title}</h2>}
-        {subtitle && <p className="mt-1 text-sm text-slate-500">{subtitle}</p>}
-      </div>
+    <section className="w-full min-w-0 pb-24">
 
-      <form name="edulinka-form" className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        {showBackButton && <RMBackButton />}
-        <div className="space-y-6">
-          {formState.data.map((row: any, rowIndex: number) => (
-            <div className="grid grid-cols-12 gap-x-5 gap-y-5" key={row.id || rowIndex}>
-              {row.items.map((col: any, colIndex: number) => (
-                <div
-                  className={toSpanClass(col.data.className, row.items.length ? 12 / row.items.length : 12)}
-                  key={col.data.name}
-                >
-                  {col.data.label && (
-                    <label className="mb-1.5 block text-sm font-medium text-slate-700">{col.data.label}</label>
-                  )}
-                  {renderField(col, rowIndex, colIndex)}
-                </div>
-              ))}
-            </div>
-          ))}
+      {/* Form Heading */}
+      {(title || subtitle) && (
+        <div className="mb-6">
+          {title && (
+            <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+              {title}
+            </h2>
+          )}
+
+          {subtitle && (
+            <p className="mt-1 text-sm text-slate-500">
+              {subtitle}
+            </p>
+          )}
         </div>
+      )}
 
-        {!hidden && (
-          <div className="mt-8 flex items-center justify-end gap-3 border-t border-slate-100 pt-6">
-            {showBackButton && <RMBackButton className="!mb-0" />}
-            <MSButton disabled={!formState.valid} text={text ? text : 'Save'} onClick={save} />
+      <form
+        id="edulinka-form"
+        name="edulinka-form"
+        className="w-full border-0 bg-transparent shadow-none"
+      >
+
+        {/* Form Top Accent */}
+        <div className="h-1 bg-gradient-to-r from-blue-600 via-indigo-500 to-violet-500" />
+
+        {showBackButton && (
+          <div className="border-b border-slate-100 px-5 py-4 sm:px-8">
+            <RMBackButton />
           </div>
         )}
+
+        {/* Form Content */}
+        <div className="space-y-5 p-5 sm:p-8">
+
+          {formState.data?.map((row: any, rowIndex: number) => (
+            <section
+              key={row.id || rowIndex}
+              className="rounded-xl border border-slate-100 bg-slate-50/60 p-2 sm:p-2"
+            >
+              <div className="grid grid-cols-12 gap-x-4 gap-y-5">
+
+                {row.items.map((col: any, colIndex: number) => (
+                  <div
+                    className={toSpanClass(
+                      col.data.className,
+                      row.items.length
+                        ? Math.floor(12 / row.items.length)
+                        : 12
+                    )}
+                    key={col.data.name}
+                  >
+                    {col.data.label && (
+                      <label className="mb-2 block text-sm font-semibold text-slate-700">
+                        {col.data.label}
+                        {col.data.validation?.required && (
+                          <span className="ml-1 text-rose-500">*</span>
+                        )}
+                      </label>
+                    )}
+
+                    {renderField(col, rowIndex, colIndex)}
+                  </div>
+                ))}
+
+              </div>
+            </section>
+          ))}
+
+        </div>
+
+{/* Sticky Form Footer */}
+{!hidden && (
+  <div
+    className="
+      fixed bottom-0 right-0 left-[256px]
+      z-50
+      border-t border-slate-200
+      bg-white/95
+      shadow-[0_-6px_15px_-5px_rgba(15,23,42,0.12)]
+      backdrop-blur-m
+    "
+  >
+    <div className="
+      flex w-full items-center justify-end gap-3
+      px-6 py-4 sm:px-8
+    ">
+      {/* Cancel */}
+      <button
+        type="button"
+        onClick={() => props.onCancel?.()}
+        className="
+          rounded-lg border border-slate-300
+          bg-white px-6 py-2.5
+          text-sm font-semibold text-slate-600
+          hover:bg-slate-50
+          transition
+        "
+      >
+        Cancel
+      </button>
+
+      {/* Save */}
+      <button
+        type="button"
+        form="edulinka-form"
+        disabled={!formState.valid}
+        onClick={save}
+        className="
+          rounded-lg bg-blue-600 px-8 py-2.5
+          text-sm font-semibold text-white
+          shadow-sm transition
+          hover:bg-blue-700
+          disabled:cursor-not-allowed
+          disabled:opacity-50
+        "
+      >
+        {text || 'Save'}
+      </button>
+    </div>
+  </div>
+)}
+
       </form>
     </section>
   )
