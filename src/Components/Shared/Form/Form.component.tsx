@@ -8,6 +8,7 @@ import MSButton from '../Form-Elements/Button'
 import RMBackButton from '../Form-Elements/BackButton'
 import { checkFormValidity } from '../../../Shared/form-validator'
 import { getImageFromArrayBuffer } from '../../../Shared/Utils/Utility'
+import { useNavigate } from 'react-router-dom'
 
 const SPAN_CLASSES: Record<number, string> = {
   1: 'col-span-12 sm:col-span-1',
@@ -34,6 +35,7 @@ const MSForm = (props: any) => {
   const { formData, onFormChange, title, subtitle, onFieldChange, onFormSubmit, text, hidden, showBackButton } = props
   const [formState, setFormState] = useState({ ...formData })
   const [formFlatData, setFormFlatData] = useState<any>({})
+  const navigate = useNavigate()
 
   const inputChangeHandler = (value: any, name: string, fieldStatus: any, rowIndex: number, colIndex: number) => {
     const updatedState: any = { ...formState }
@@ -111,6 +113,10 @@ const MSForm = (props: any) => {
           </>
         )
     }
+  }
+
+  const cancel = () => {
+    navigate('/dashboard')
   }
 
   return (
@@ -191,46 +197,45 @@ const MSForm = (props: any) => {
 {!hidden && (
   <div
     className="
-      fixed bottom-0 right-0 left-[256px]
-      z-50
+      fixed bottom-0 left-0 right-0 z-50 md:left-[256px]
       border-t border-slate-200
-      bg-white/95
-      shadow-[0_-6px_15px_-5px_rgba(15,23,42,0.12)]
-      backdrop-blur-m
+      bg-white shadow-[0_-4px_12px_rgba(0,0,0,0.04)]
     "
   >
-    <div className="
-      flex w-full items-center justify-end gap-3
-      px-6 py-4 sm:px-8
-    ">
-      {/* Cancel */}
+    <div
+      className="
+        flex w-full flex-row items-center justify-end
+        gap-3 px-4 py-3
+        sm:px-6 sm:py-4
+        lg:px-8
+      "
+    >
       <button
         type="button"
-        onClick={() => props.onCancel?.()}
+        onClick={cancel}
         className="
-          rounded-lg border border-slate-300
-          bg-white px-6 py-2.5
-          text-sm font-semibold text-slate-600
+          min-w-0 flex-1 rounded-lg
+          border border-slate-300
+          px-4 py-3 text-sm font-semibold
+          text-slate-600 transition
           hover:bg-slate-50
-          transition
+          sm:flex-none sm:min-w-28
         "
       >
         Cancel
       </button>
 
-      {/* Save */}
       <button
         type="button"
-        form="edulinka-form"
-        disabled={!formState.valid}
         onClick={save}
+        disabled={!formState.valid}
         className="
-          rounded-lg bg-blue-600 px-8 py-2.5
+          min-w-0 flex-1 rounded-lg
+          bg-blue-600 px-4 py-3
           text-sm font-semibold text-white
-          shadow-sm transition
-          hover:bg-blue-700
-          disabled:cursor-not-allowed
-          disabled:opacity-50
+          transition hover:bg-blue-700
+          disabled:cursor-not-allowed disabled:opacity-50
+          sm:flex-none sm:min-w-28
         "
       >
         {text || 'Save'}

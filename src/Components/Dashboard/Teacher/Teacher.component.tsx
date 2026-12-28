@@ -284,6 +284,7 @@ const Teacher: React.FC<any> = (props: any) => {
                 fileFormData.append('data', JSON.stringify(teacherDetails));
             }
             const resp = await updateTeacher(fileFormData);
+            if(resp?.success) navigate('/dashboard')
         } else {
             const orgName = authState.user.role === AppEnum.ROLE_ADMIN ? authState.user?.name : await getOrgName(authState?.user?.orgId)
             teacherDetails = {
@@ -299,6 +300,7 @@ const Teacher: React.FC<any> = (props: any) => {
             fileFormData.append('file', data.img);
             fileFormData.append('data', JSON.stringify(teacherDetails));
             const resp = await saveTeacher(fileFormData);
+            if(resp?.success) navigate('/dashboard')
         }
     }
 
