@@ -148,18 +148,18 @@ const DashboardRoutesConfig = [
     {
         path: 'fee',
         text: 'Student Fee',
-        element: <PrivateRoute roles={[AppEnum.ROLE_STAFF]}><AddStudentFee /></PrivateRoute> ,
+        element: <PrivateRoute roles={[AppEnum.ROLE_STAFF, AppEnum.ROLE_ADMIN]}><AddStudentFee /></PrivateRoute> ,
         icon: '',
         align: 'left',
-        roles: [AppEnum.ROLE_STAFF]
+        roles: [AppEnum.ROLE_STAFF, AppEnum.ROLE_ADMIN]
     },
     {
         path: 'fee-structure',
         text: 'Fee Structure',
-        element: <PrivateRoute roles={[AppEnum.ROLE_STAFF]}><AddFeeStructure /></PrivateRoute> ,
+        element: <PrivateRoute roles={[AppEnum.ROLE_STAFF, AppEnum.ROLE_ADMIN]}><AddFeeStructure /></PrivateRoute> ,
         icon: '',
         align: 'left',
-        roles: [AppEnum.ROLE_STAFF]
+        roles: [AppEnum.ROLE_STAFF, AppEnum.ROLE_ADMIN]
     },
     {
         path: 'fin-reports',
