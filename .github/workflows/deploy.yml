@@ -36,7 +36,7 @@ jobs:
         run: npm ci
 
       - name: Build Vite application
-        run: npm run build
+        run: npm run build:prod
 
       - name: Verify build
         run: |
