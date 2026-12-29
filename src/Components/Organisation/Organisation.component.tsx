@@ -266,7 +266,7 @@ const Orgainisation: React.FC<any> = () => {
             <div className="min-w-0 flex-1">
                 <MSButton
                     text="Approve"
-                    disabled={location.state?.data?.status}
+                    disabled={location.state?.data?.status === 'Approved'}
                     onClick={() => approveReject(true)}
                     className="btn-success w-full"
                 />
@@ -275,7 +275,7 @@ const Orgainisation: React.FC<any> = () => {
             <div className="min-w-0 flex-1">
                 <MSButton
                     text="Reject"
-                    disabled={location.state?.data?.status}
+                    disabled={location.state?.data?.status === 'Rejected'}
                     onClick={() => approveReject(false)}
                     className="btn-danger w-full"
                 />
