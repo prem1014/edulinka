@@ -196,11 +196,12 @@ const MSForm = (props: any) => {
 {/* Sticky Form Footer */}
 {!hidden && (
   <div
-    className="
-      fixed bottom-0 left-0 right-0 z-50 md:left-[256px]
-      border-t border-slate-200
-      bg-white shadow-[0_-4px_12px_rgba(0,0,0,0.04)]
-    "
+  className="fixed bottom-0 z-40 bg-white border-t border-gray-200
+             shadow-[0_-4px_8px_-6px_rgba(0,0,0,0.2)]"
+  style={{
+    left: "var(--sidebar-width, 0px)",
+    width: "calc(100% - var(--sidebar-width, 0px))",
+  }}
   >
     <div
       className="
