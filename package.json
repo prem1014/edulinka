@@ -8,7 +8,7 @@
     "build": "vite build",
     "dev:qa": "vite --mode qa",
     "build:qa": "vite build --mode qa",
-    "build:prod": "vite build --mode production",
+    "build:prod": "vite build --mode production && node scripts/create-404.mjs",
     "typecheck": "tsc -b",
     "lint": "eslint .",
     "preview": "vite preview"

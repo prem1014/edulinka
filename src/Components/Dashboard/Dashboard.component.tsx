@@ -172,7 +172,9 @@ const Dashboard = () => {
   }
 
   return (
-    <div className="flex min-h-screen bg-slate-100">
+    <div className="flex min-h-screen bg-slate-100"   style={{
+    "--sidebar-width": "256px",
+  } as React.CSSProperties}>
       <AppSideNavBar>
         <div className="mb-6 px-2">
           <NavLink to="/" className="flex items-center gap-2.5">
